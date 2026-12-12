@@ -6,22 +6,6 @@ A reconfigurable SRAM for quantized neural network accelerators. One physical 12
 
 The circuits were designed at transistor level in **Cadence Virtuoso** (90 nm) and characterized with DC and transient simulation. The precision-mode control logic is written in **Verilog** with a self-checking testbench. All simulation decks and scripts are included, so every number below can be reproduced.
 
-Done as part of the B.Tech ECE VLSI course at **VIT Chennai** (2026).
-
----
-
-## Team
-
-| Name | Reg. No. |
-|---|---|
-| Poorvi Tarakesh | 24BEC1100 |
-| Nishika Agarwal | 24BEC1214 |
-| Aarnav S Nambiar | 24BEC1048 |
-| Soumyodeep Mallick | 24BEC1101 |
-
-**Guide:** Prof. Girija Shankar Sahoo, School of Electronics Engineering (SENSE), VIT Chennai
-
----
 
 ## Key results
 
